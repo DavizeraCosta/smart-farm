@@ -1,0 +1,1 @@
+tellraw @a [{"text":"[Smart Farm] ","color":"green","bold":true},{"text":"Datapack carregado. Olhe para o SUL e use: ","color":"white","bold":false},{"text":"/function smart_farm:build","color":"aqua","bold":false}]
